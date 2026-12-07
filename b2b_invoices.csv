@@ -1,0 +1,7 @@
+order_id,customer_name,order_date,amount,status
+10041,  aliakbar karimov ,2026/11/01,"$145.00",completed
+10042,MALIKA TOSHEVA,11-02-2026, 89.50 ,PENDING
+10043,timur ismailov,2026-11-03,n/a,completed
+10044,  ,11/04/2026,"$2,340.00",Failed
+10045,nodira rustamova,Nov 5 2026,310.00,completed
+10046,MALIKA TOSHEVA,11-02-2026, 89.50 ,PENDING
